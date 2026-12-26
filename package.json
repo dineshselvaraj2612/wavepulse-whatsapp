@@ -2,6 +2,9 @@
   "name": "wavepulse-whatsapp-sender",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": "22.x"
+  },
   "description": "Sellable multi-tenant WhatsApp Business Cloud API bulk message sender with real-time delivery, read receipt, reply, and link click tracking.",
   "scripts": {
     "dev": "next dev",
